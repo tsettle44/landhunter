@@ -1,0 +1,1516 @@
+[
+  {
+    "name": "Deam Lake SRA",
+    "category": "Forest",
+    "lat": 38.46194007295124,
+    "lng": -85.86546826942703,
+    "activities": [
+      "boating",
+      "camping",
+      "fishing",
+      "swimming",
+      "hiking",
+      "biking",
+      "picnicking",
+      "playground",
+      "interpretive center"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/deam-lake-sra/"
+  },
+  {
+    "name": "Whitewater Memorial State Park",
+    "category": "Park",
+    "lat": 39.61399001742603,
+    "lng": -84.94890738350094,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "bridle trails",
+      "CABINS",
+      "CAMPING",
+      "seasonal interpretive center",
+      "picnicking",
+      "saddle barn",
+      "dump station",
+      "fishing",
+      "fishing pier",
+      "YOUTH TENT AREAS",
+      "hike trails",
+      "seasonal interpre"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/whitewater-memorial-state-park"
+  },
+  {
+    "name": "Brookville Lake Mounds SRA",
+    "category": "Reservoir",
+    "lat": 39.50305873952749,
+    "lng": -84.9510701646812,
+    "activities": [
+      "archery range",
+      "bike trails",
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "golf course",
+      "hike trails",
+      "hunting",
+      "seasonal interpretive service",
+      "marina",
+      "picnicking",
+      "play/sports area",
+      "SHELTER HOUSE",
+      "target ranges",
+      "swimming beach",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/files/brookville_mounds_electric.pdf"
+  },
+  {
+    "name": "Clifty Falls State Park",
+    "category": "Park",
+    "lat": 38.770351744513,
+    "lng": -85.43627930677842,
+    "activities": [
+      "camping",
+      "dump station",
+      "HIKE TRAILS",
+      "INN",
+      "seasonal interpretive service",
+      "SEASONAL INTERPRETIVE CENTER",
+      "picnicking",
+      "SHELTER HOUSE",
+      "SWIMMING POOL",
+      "youth tent areas"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/clifty-falls-state-park/"
+  },
+  {
+    "name": "Chain O'Lakes State Park",
+    "category": "Park",
+    "lat": 41.34130768930785,
+    "lng": -85.40149111214109,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "cabins",
+      "CAMPING",
+      "cross-country skiing",
+      "picnicking",
+      "youth tent areas",
+      "dump station",
+      "fishing",
+      "fishing pier",
+      "hike trails",
+      "seasonal interpretive service",
+      "seasonal interpretive center",
+      "swimming beach"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/chain-o-lakes-state-park/"
+  },
+  {
+    "name": "Falls of the Ohio State Park",
+    "category": "Park",
+    "lat": 38.27659758982903,
+    "lng": -85.76348922750552,
+    "activities": [
+      "boat ramps",
+      "fishing",
+      "HIKE TRAILS",
+      "seasonal interpretive service",
+      "historic feature(s)",
+      "SEASONAL INTERPRETIVE CENTER",
+      "WILDLIFE WATCHING"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/falls-of-the-ohio-state-park/"
+  },
+  {
+    "name": "Harmonie State Park",
+    "category": "Park",
+    "lat": 38.09003872500812,
+    "lng": -87.9446157362835,
+    "activities": [
+      "bike trails",
+      "boating",
+      "boat ramps",
+      "bridle trails",
+      "CABINS",
+      "CAMPING",
+      "dump station",
+      "swimming pool",
+      "fishing",
+      "HIKE TRAILS",
+      "seasonal interpretive service",
+      "seasonal interpretive center",
+      "picnicking",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/harmonie-state-park/"
+  },
+  {
+    "name": "Tippecanoe River State Park",
+    "category": "Park",
+    "lat": 41.117293546454896,
+    "lng": -86.601592048911,
+    "activities": [
+      "boat ramps",
+      "CAMPING",
+      "cross-country skiing",
+      "dump station",
+      "fishing",
+      "hike trails",
+      "bridle trails",
+      "seasonal interpretive service",
+      "PICNICKING",
+      "SHELTER HOUSE",
+      "youth tent areas",
+      "group camp"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/tippecanoe-river-state-park"
+  },
+  {
+    "name": "Monroe Lake Paynetown SRA",
+    "category": "Reservoir",
+    "lat": 39.08996871358554,
+    "lng": -86.42850461011564,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "camping",
+      "fishing",
+      "FISHING PIER",
+      "marina",
+      "hike trails",
+      "hunting",
+      "INN restaurant",
+      "dump station",
+      "seasonal interpretive center",
+      "PICNICKING",
+      "play/sports area",
+      "SHELTER HOUSE",
+      "swimming"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/monroe-lake/"
+  },
+  {
+    "name": "Indiana Dunes State Park",
+    "category": "Park",
+    "lat": 41.65484279910104,
+    "lng": -87.06255881969658,
+    "activities": [
+      "camping",
+      "cross-country skiing",
+      "dump station",
+      "HIKE TRAILS",
+      "seasonal interpretive service",
+      "seasonal interpretive center",
+      "picnicking",
+      "shelter house",
+      "swimming beach",
+      "sledding/tobogganing",
+      "youth tent areas",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/indiana-dunes-state-park/"
+  },
+  {
+    "name": "Lincoln State Park",
+    "category": "Park",
+    "lat": 38.111190766235644,
+    "lng": -86.99807169586222,
+    "activities": [
+      "boat launch ramp",
+      "boat rental",
+      "COTTAGES",
+      "CAMPING",
+      "dump station",
+      "FISHING",
+      "group camp",
+      "hike",
+      "historic feature(s)",
+      "interpretive center",
+      "interpretive services",
+      "picnicking",
+      "shelter houses",
+      "swimming beach",
+      "youth tent area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/lincoln-state-park/"
+  },
+  {
+    "name": "Mississinewa Lake Miami SRA",
+    "category": "Reservoir",
+    "lat": 40.697899268829325,
+    "lng": -85.95462940238745,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "cabins",
+      "CAMPING",
+      "dump station",
+      "FISHING",
+      "FISHING PIER",
+      "HIKE TRAIL",
+      "hunting",
+      "seasonal interpretive service",
+      "marina",
+      "PICNICKING",
+      "swimming beach",
+      "youth tent areas",
+      "trapping",
+      ""
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/mississinewa-lake/"
+  },
+  {
+    "name": "Ouabache State Park",
+    "category": "Park",
+    "lat": 40.7247860687237,
+    "lng": -85.122416237715,
+    "activities": [
+      "bike trails",
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "CAMPING",
+      "cross-country skiing",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "seasonal interpretive service",
+      "picnicking",
+      "play/sports area",
+      "SHELTER HOUSE"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/ouabache-state-park/"
+  },
+  {
+    "name": "Charlestown State Park",
+    "category": "Park",
+    "lat": 38.44823863016917,
+    "lng": -85.64402640590417,
+    "activities": [
+      "boating",
+      "boat rental",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "hike trails",
+      "play/sports area",
+      "picnicking",
+      "shelter house",
+      "WILDLIFE WATCHING"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/charlestown-state-park/"
+  },
+  {
+    "name": "Prophetstown State Park",
+    "category": "Park",
+    "lat": 40.497371102195046,
+    "lng": -86.84249301116,
+    "activities": [
+      "BIKE TRAILS",
+      "CAMPING",
+      "dump station",
+      "hike trails",
+      "seasonal interpretive service",
+      "PICNICKING",
+      "PLAY/SPORTS AREA",
+      "SHELTER HOUSE",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/prophetstown-state-park/"
+  },
+  {
+    "name": "Shades State Park",
+    "category": "Park",
+    "lat": 39.929580429134276,
+    "lng": -87.0725408996364,
+    "activities": [
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "hike trails",
+      "seasonal interpretive service",
+      "PICNICKING",
+      "shelter house",
+      "youth tent areas",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/shades-state-park"
+  },
+  {
+    "name": "Salamonie Lake",
+    "category": "Reservoir",
+    "lat": 40.76642426060303,
+    "lng": -85.62737117492279,
+    "activities": [
+      "amphitheater",
+      "basketball",
+      "bike trails",
+      "boating",
+      "boat ramps",
+      "bridle trails",
+      "CAMPING",
+      "canoe/kayak",
+      "cross-country ski",
+      "fishing",
+      "FISHING PIER",
+      "hike trails",
+      "horseshoe pits",
+      "hunting",
+      "INTERPRETIVE NATURE CENTER/SERVICES",
+      "mountain bike trail",
+      "picnicking",
+      "SHELTERHOUSE",
+      "playgrounds",
+      "snowmobile trails",
+      "swim beach",
+      "volleyball",
+      "waterski"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/salamonie-lake/"
+  },
+  {
+    "name": "Monroe Lake Allen's Creek SRA",
+    "category": "Reservoir",
+    "lat": 39.031114945245,
+    "lng": -86.44533835513228,
+    "activities": [
+      "boat launch",
+      "camping"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/monroe-lake/"
+  },
+  {
+    "name": "Harrison-Crawford State Forest",
+    "category": "Forest",
+    "lat": 38.19701836358487,
+    "lng": -86.26814582382421,
+    "activities": [
+      "camping",
+      "boat ramps",
+      "fishing",
+      "hike trails",
+      "bridle trails",
+      "hunting",
+      "trapping"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/harrison-crawford-state-forest/"
+  },
+  {
+    "name": "Pike State Forest",
+    "category": "Forest",
+    "lat": 38.35430157971123,
+    "lng": -87.16001632159097,
+    "activities": [
+      "bridle trails",
+      "camping",
+      "hike trails",
+      "hunting",
+      "picnicking",
+      "play/sports area",
+      "shelter house"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/pike-state-forest"
+  },
+  {
+    "name": "Starve Hollow SRA",
+    "category": "Forest",
+    "lat": 38.81657976268921,
+    "lng": -86.08205958595116,
+    "activities": [
+      "hike",
+      "bike",
+      "PICNICKING",
+      "playground",
+      "INTERPRETIVE CENTER",
+      "FISHING",
+      "SWIMMING",
+      "boating",
+      "boat/kayak rentals",
+      "CAMPING",
+      "RENT-A-CAMP CABINS",
+      "campstore"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/starve-hollow-sra"
+  },
+  {
+    "name": "Mounds State Park",
+    "category": "Park",
+    "lat": 40.095399280694195,
+    "lng": -85.61966528191385,
+    "activities": [
+      "camping",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "interpretive service",
+      "historic feature(s)",
+      "INTERPRETIVE CENTER",
+      "PICNICKING",
+      "play/sports area",
+      "SHELTER HOUSE",
+      "youth tent areas"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/mounds-state-park/"
+  },
+  {
+    "name": "Clifty Falls State Park",
+    "category": "Park",
+    "lat": 38.742692950633945,
+    "lng": -85.41271062768662,
+    "activities": [
+      "camping",
+      "dump station",
+      "HIKE TRAILS",
+      "INN",
+      "seasonal interpretive service",
+      "SEASONAL INTERPRETIVE CENTER",
+      "picnicking",
+      "SHELTER HOUSE",
+      "SWIMMING POOL",
+      "youth tent areas"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/clifty-falls-state-park/"
+  },
+  {
+    "name": "Fort Harrison State Park",
+    "category": "Park",
+    "lat": 39.865042663752156,
+    "lng": -86.01672744341663,
+    "activities": [
+      "bike trails",
+      "cross-country skiing",
+      "FISHING",
+      "HIKE TRAILS",
+      "golf course",
+      "historic features",
+      "inn",
+      "interpretive service",
+      "INTERPRETIVE CENTER",
+      "PICNICKING",
+      "PLAY/SPORTS AREA"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/fort-harrison-state-park/"
+  },
+  {
+    "name": "Hardy Lake SRA",
+    "category": "Reservoir",
+    "lat": 38.7766116620297,
+    "lng": -85.70554108864724,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat ramps",
+      "camping",
+      "dump station",
+      "FISHING PIER",
+      "hike trails",
+      "hunting",
+      "seasonal interpretive service",
+      "picnicking",
+      "play/sports area",
+      "SHELTER HOUSE",
+      "swimming beach"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/hardy-lake/"
+  },
+  {
+    "name": "Patoka Lake",
+    "category": "Reservoir",
+    "lat": 38.38450072611276,
+    "lng": -86.64711967981087,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat rental",
+      "bike trails",
+      "camping",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "hike trails",
+      "hunting",
+      "seasonal interpretive service",
+      "picnicking",
+      "shelter house",
+      "swimming beach"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/patoka-lake/"
+  },
+  {
+    "name": "Pokagon State Park",
+    "category": "Park",
+    "lat": 41.70764266087478,
+    "lng": -85.022612554534,
+    "activities": [
+      "bike trails",
+      "boating",
+      "boat rental",
+      "cabins",
+      "CAMPING",
+      "cross-country skiing",
+      "dump station",
+      "fishing",
+      "group camp",
+      "HIKE TRAILS",
+      "INN",
+      "seasonal interpretive service",
+      "seasonal interpretive center",
+      "PICNICKING",
+      ""
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/pokagon-state-parktrine-state-recreation-area/"
+  },
+  {
+    "name": "Turkey Run State Park",
+    "category": "Park",
+    "lat": 39.88295749660761,
+    "lng": -87.20219355969468,
+    "activities": [
+      "cabins",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "hike trails",
+      "historic features",
+      "INN",
+      "INN RESTAURANT",
+      "interpretive service",
+      "INTERPRETIVE CENTER",
+      "picnicking",
+      "play/sports area",
+      "saddle barn",
+      "SHELTER HOUSE",
+      "swimming pool",
+      "youth tent"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/turkey-run-state-park/"
+  },
+  {
+    "name": "Martin State Forest",
+    "category": "Forest",
+    "lat": 38.70166875549108,
+    "lng": -86.7277076521728,
+    "activities": [
+      "CAMPING",
+      "fishing",
+      "hike trails",
+      "hunting",
+      "mountain bike",
+      "picnicking",
+      "play/sports area",
+      "trapping",
+      "SHELTER HOUSE"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/martin-state-forest/"
+  },
+  {
+    "name": "Morgan-Monroe State Forest",
+    "category": "Forest",
+    "lat": 39.32583699739748,
+    "lng": -86.41996698688448,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "camping",
+      "fishing",
+      "hike",
+      "hunting",
+      "picnicking",
+      "shelter house",
+      "group camp",
+      "trapping"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/morgan-monroe-state-forest/"
+  },
+  {
+    "name": "Owen-Putnam State Forest",
+    "category": "Forest",
+    "lat": 39.3205198155027,
+    "lng": -86.84544008119046,
+    "activities": [
+      "camping",
+      "hike",
+      "bridle trails",
+      "hunting",
+      "mountain bike",
+      "trapping",
+      "dump station",
+      "fishing"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/owen-putnam-state-forest/"
+  },
+  {
+    "name": "Salamonie River State Forest",
+    "category": "Forest",
+    "lat": 40.80982250221181,
+    "lng": -85.68986669398177,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "bridle trails",
+      "camping",
+      "fishing",
+      "hike trails",
+      "historic feature(s)",
+      "hunting",
+      "picnicking",
+      "play/sports area",
+      "shelter house",
+      "wildlife watching",
+      "trapping"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/salamonie-river-state-forest/"
+  },
+  {
+    "name": "Selmier State Forest",
+    "category": "Forest",
+    "lat": 39.03571774291093,
+    "lng": -85.59543072273877,
+    "activities": [
+      "fishing",
+      "hike trails",
+      "hunting"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/selmier-state-forest/"
+  },
+  {
+    "name": "Yellowwood State Forest",
+    "category": "Forest",
+    "lat": 39.182695674144355,
+    "lng": -86.33938764484814,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "bridle trails",
+      "camping",
+      "fishing",
+      "HIKE TRAILS",
+      "hunting",
+      "picnicking",
+      "shelter house",
+      "group camp",
+      "trapping"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/yellowwood-state-forest/"
+  },
+  {
+    "name": "Atterbury Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.361172491248254,
+    "lng": -86.03073113899966,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "fishing",
+      "FISHING PIER",
+      "HUNTING",
+      "target ranges",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/atterbury-fwa/"
+  },
+  {
+    "name": "Crosley Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 38.95496261791485,
+    "lng": -85.60089180743816,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "fishing",
+      "HUNTING",
+      "target ranges",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/crosley-fwa/"
+  },
+  {
+    "name": "Winamac Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.12767570113469,
+    "lng": -86.63139335615604,
+    "activities": [
+      "ARCHERY range",
+      "dog training areas",
+      "FISHING",
+      "HUNTING",
+      "TARGET RANGES",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/winamac-fwa"
+  },
+  {
+    "name": "Chinook Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.45870718117546,
+    "lng": -87.1987505080862,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "fishing",
+      "hunting",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/chinook-fwa"
+  },
+  {
+    "name": "Bluegrass Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 38.089021812879146,
+    "lng": -87.46522299975867,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "fishing",
+      "hunting",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/blue-grass-fwa/"
+  },
+  {
+    "name": "Fairbanks Landing Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.21957403733758,
+    "lng": -87.55380810397904,
+    "activities": [
+      "fishing",
+      "hunting",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/fairbanks-landing-fwa/"
+  },
+  {
+    "name": "Goose Pond Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 38.99430630983803,
+    "lng": -87.17177261483522,
+    "activities": [
+      "dog training areas",
+      "fishing",
+      "hike trails",
+      "hunting",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/goose-pond-fwa/"
+  },
+  {
+    "name": "Hovey Lake Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 37.81622508347388,
+    "lng": -87.9591367243082,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "fishing",
+      "hunting",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/hovey-lake-fwa"
+  },
+  {
+    "name": "Glendale Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 38.55178106611787,
+    "lng": -87.05149240055786,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "camping",
+      "dog training",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "HUNTING",
+      "picnicking",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/glendale-fwa/"
+  },
+  {
+    "name": "LaSalle Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.1524312539757,
+    "lng": -87.48234953402677,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "fishing",
+      "HUNTING",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/lasalle-fwa"
+  },
+  {
+    "name": "Hillenbrand Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.111666360801365,
+    "lng": -87.1474130703659,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "fishing",
+      "HUNTING",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/hillenbrand-fwa"
+  },
+  {
+    "name": "Jasper-Pulaski Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.13646038549104,
+    "lng": -86.91749060641955,
+    "activities": [
+      "archery range",
+      "dog training",
+      "fishing",
+      "hunting",
+      "TARGET RANGES",
+      "trapping",
+      "WILDLIFE WATCHING"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/jasper-pulaski-fwa/"
+  },
+  {
+    "name": "Kingsbury Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.51922088537607,
+    "lng": -86.6241806237214,
+    "activities": [
+      "ARCHERY range",
+      "boat ramps",
+      "dog training areas",
+      "FISHING",
+      "HUNTING",
+      "TARGET RANGES",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/kingsbury-fwa"
+  },
+  {
+    "name": "Pigeon River Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.68549497829588,
+    "lng": -85.26783065457431,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat ramps",
+      "camping",
+      "dog training areas",
+      "fishing",
+      "HUNTING",
+      "target ranges",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/pigeon-river-fwa/"
+  },
+  {
+    "name": "Tri-County Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.35726569363327,
+    "lng": -85.68206794533582,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "FISHING",
+      "HUNTING",
+      "target ranges",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/tri-county-fwa"
+  },
+  {
+    "name": "Sugar Ridge Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 38.35530040128921,
+    "lng": -87.23431137094501,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat ramps",
+      "dog training areas",
+      "FISHING",
+      "hunting",
+      "target ranges",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/sugar-ridge-fwa"
+  },
+  {
+    "name": "Splinter Ridge Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 38.7458080310595,
+    "lng": -85.20382319353652,
+    "activities": [
+      "hunting",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/splinter-ridge-fwa/"
+  },
+  {
+    "name": "Kankakee Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 41.25914357031165,
+    "lng": -86.78204030491281,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "FISHING",
+      "HUNTING",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/kankakee-fwa/"
+  },
+  {
+    "name": "Wilbur Wright Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.96480900537962,
+    "lng": -85.35258523268891,
+    "activities": [
+      "dog training areas",
+      "fishing",
+      "HUNTING",
+      "target ranges",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/wilbur-wright-fwa/"
+  },
+  {
+    "name": "Willow Slough Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 40.97295274557274,
+    "lng": -87.51778482052246,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "camping",
+      "dog training areas",
+      "FISHING",
+      "HUNTING",
+      "picnicking",
+      "target ranges",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/willow-slough-fwa/"
+  },
+  {
+    "name": "Deer Creek Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.573602466820965,
+    "lng": -86.88617756572839,
+    "activities": [
+      "fishing",
+      "hunting",
+      "trapping",
+      "wildlife watching."
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/deer-creek-fwa"
+  },
+  {
+    "name": "Wabashiki Fish & Wildlife Area",
+    "category": "FWA",
+    "lat": 39.46701897070205,
+    "lng": -87.4422423635178,
+    "activities": [
+      "fishing",
+      "hunting",
+      "wildlife watching",
+      "river access."
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/wabashiki-fwa"
+  },
+  {
+    "name": "Summit Lake State Park",
+    "category": "Park",
+    "lat": 40.02064467767432,
+    "lng": -85.30313876244261,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "CAMPING",
+      "cross-country skiing",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "seasonal interpretive service",
+      "picnicking",
+      "play/sports area",
+      "boat rental",
+      "shelter house",
+      "swimming beach",
+      "youth tent areas",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/summit-lake-state-park/"
+  },
+  {
+    "name": "Shakamak State Park",
+    "category": "Park",
+    "lat": 39.176251355135825,
+    "lng": -87.23451629817829,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "CABINS",
+      "camping",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "GROUP CAMP",
+      "hike trails",
+      "seasonal interpretive service",
+      "SEASONAL INTERPRETIVE CENTER",
+      "picnicking",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/shakamak-state-park/"
+  },
+  {
+    "name": "Spring Mill State Park",
+    "category": "Park",
+    "lat": 38.72839834443227,
+    "lng": -86.41376519201486,
+    "activities": [
+      "bike trails",
+      "camping",
+      "cave tours",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "historic feature(s)",
+      "INN",
+      "INN RESTAURANT",
+      "seasonal interpretive service",
+      "seasonal interpretive center",
+      "mountain biking",
+      "picnicking",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/spring-mill-state-park/"
+  },
+  {
+    "name": "Brookville Lake Quakertown SRA",
+    "category": "Reservoir",
+    "lat": 39.58898309826277,
+    "lng": -84.99740762303882,
+    "activities": [
+      "archery range",
+      "bike trails",
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "golf course",
+      "hike trails",
+      "hunting",
+      "seasonal interpretive service",
+      "marina",
+      "picnicking",
+      "play/sports area",
+      "SHELTER HOUSE",
+      "target ranges",
+      "swimming beach",
+      "trapping",
+      "wildlife watching"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/brookville-lake/"
+  },
+  {
+    "name": "Brown County State Park (Horsemen Campground Gate)",
+    "category": "Park",
+    "lat": 39.12899779566411,
+    "lng": -86.19549070638453,
+    "activities": [
+      "bridle trails",
+      "cabins",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "INN",
+      "interpretive service",
+      "mountain bike",
+      "INTERPRETIVE CENTER",
+      "picnicking",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/brown-county-state-park/"
+  },
+  {
+    "name": "Brown County State Park (North Gate)",
+    "category": "Park",
+    "lat": 39.19314069625103,
+    "lng": -86.21656768464184,
+    "activities": [
+      "bridle trails",
+      "cabins",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "INN",
+      "interpretive service",
+      "mountain bike",
+      "INTERPRETIVE CENTER",
+      "picnicking",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/brown-county-state-park/"
+  },
+  {
+    "name": "Brown County State Park (West Gate)",
+    "category": "Park",
+    "lat": 39.17648745534923,
+    "lng": -86.2657989080774,
+    "activities": [
+      "bridle trails",
+      "cabins",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "HIKE TRAILS",
+      "INN",
+      "interpretive service",
+      "mountain bike",
+      "INTERPRETIVE CENTER",
+      "picnicking",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/brown-county-state-park/"
+  },
+  {
+    "name": "Cagles Mill Lake Lieber SRA",
+    "category": "Reservoir",
+    "lat": 39.486879926365894,
+    "lng": -86.87620048570518,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "HIKE TRAILS",
+      "HUNTING",
+      "seasonal interpretive service",
+      "seasonal interpretive center",
+      "marina",
+      "picnicking",
+      "play/sports area",
+      "boat rental"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/cagles-mill-lake-lieber-and-cataract-falls-sra/"
+  },
+  {
+    "name": "Cecil M. Harden Lake/Raccoon SRA",
+    "category": "Reservoir",
+    "lat": 39.75627370535176,
+    "lng": -87.07439987619064,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat ramps",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "YOUTH TENT AREAS",
+      "hike trails",
+      "hunting",
+      "seasonal interpretive service",
+      "PICNICKING",
+      "play/sports area",
+      "boat rental"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/cecil-m-harden-lake-raccoon-sra/"
+  },
+  {
+    "name": "J. Edward Roush Fish and Wildlife Area",
+    "category": "FWA",
+    "lat": 40.83710506166465,
+    "lng": -85.46440100425214,
+    "activities": [
+      "archery range",
+      "boating",
+      "boat ramps",
+      "camping",
+      "fishing",
+      "FISHING PIER",
+      "hunting",
+      "picnicking",
+      "SHOOTING RANGE"
+    ],
+    "website": "https://www.in.gov/dnr/fish-and-wildlife/properties/je-roush-lake-fwa/"
+  },
+  {
+    "name": "McCormick's Creek State Park",
+    "category": "Park",
+    "lat": 39.28450097802811,
+    "lng": -86.72635097681324,
+    "activities": [
+      "cabins",
+      "CAMPING",
+      "dump station",
+      "group camp",
+      "HIKE TRAILS",
+      "INN",
+      "INN RESTAURANT",
+      "youth tent areas",
+      "seasonal interpretive service",
+      "SEASONAL INTERPRETIVE CENTER",
+      "PICNICKING",
+      "play/sports area"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/mccormicks-creek-state-park/"
+  },
+  {
+    "name": "O'Bannon Woods State Park",
+    "category": "Park",
+    "lat": 38.19930884114813,
+    "lng": -86.2659174718704,
+    "activities": [
+      "boat rental",
+      "bridle trails",
+      "CAMPING",
+      "cave tours",
+      "dump station",
+      "fishing",
+      "group camp",
+      "shelter house",
+      "SWIMMING POOL",
+      "HIKE TRAILS",
+      "historic feature(s)",
+      "SEASONAL INTERPRETIVE CENTER",
+      "seasonal interpretive services"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/obannon-woods-state-park/"
+  },
+  {
+    "name": "Potato Creek State Park",
+    "category": "Park",
+    "lat": 41.53993629881409,
+    "lng": -86.35972993840454,
+    "activities": [
+      "bike trails",
+      "boating",
+      "boat ramps",
+      "BOAT RENTAL",
+      "saddle barn",
+      "CABINS",
+      "CAMPING",
+      "cross-country skiing",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "HIKE TRAILS",
+      "seasonal interpretive service"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/potato-creek-state-park/"
+  },
+  {
+    "name": "Versailles State Park",
+    "category": "Park",
+    "lat": 39.06914503337086,
+    "lng": -85.23768647011724,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "bridle trails",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "saddle barn",
+      "SHELTER HOUSE",
+      "group camp",
+      "hike trails",
+      "seasonal interpretive service",
+      "SEASONAL INTERPRETIVE CENTER",
+      "mountain bike"
+    ],
+    "website": "https://www.in.gov/dnr/state-parks/parks-lakes/versailles-state-park"
+  },
+  {
+    "name": "Clark State Forest",
+    "category": "Forest",
+    "lat": 38.55908680648602,
+    "lng": -85.76803038245411,
+    "activities": [
+      "boat ramps",
+      "camping",
+      "FISHING",
+      "hike trails",
+      "bridle trails",
+      "hunting",
+      "mountain bike",
+      "picnicking",
+      "play/sports area",
+      "shelter house",
+      "target ranges"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/clark-state-forest/"
+  },
+  {
+    "name": "Ferdinand State Forest",
+    "category": "Forest",
+    "lat": 38.254827496002214,
+    "lng": -86.76945037481654,
+    "activities": [
+      "boating",
+      "boat ramps",
+      "boat rental",
+      "camping",
+      "fishing",
+      "hike",
+      "hunting",
+      "group camp",
+      "mountain bike",
+      "play/sports area",
+      "picnicking",
+      "shelter house",
+      "swimming beach",
+      "trapping",
+      "dump station"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/ferdinand-state-forest/"
+  },
+  {
+    "name": "Greene-Sullivan State Forest",
+    "category": "Forest",
+    "lat": 39.044869270115356,
+    "lng": -87.25899006411773,
+    "activities": [
+      "archery range",
+      "bridle trails",
+      "CAMPING",
+      "dump station",
+      "fishing",
+      "FISHING PIER",
+      "hike",
+      "hunting",
+      "picnicking",
+      "PLAY/SPORTS AREA",
+      "SHELTER HOUSE",
+      "wildlife watching",
+      "trapping"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/greene-sullivan-state-forest/"
+  },
+  {
+    "name": "Jackson-Washington State Forest",
+    "category": "Forest",
+    "lat": 38.860473768580505,
+    "lng": -86.00730084706876,
+    "activities": [
+      "ARCHERY",
+      "boating",
+      "boat ramps",
+      "bridle trails",
+      "CAMPING",
+      "fishing",
+      "FISHING PIER",
+      "HIKE TRAILS",
+      "historic feature(s)",
+      "seasonal interpretive service",
+      "hunting",
+      "mountain bike",
+      "picnicking",
+      "play/sport area",
+      "trap"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/jackson-washington-state-forest/"
+  },
+  {
+    "name": "Frances Slocum State Forest",
+    "category": "Forest",
+    "lat": 40.72566024387045,
+    "lng": -85.95436673263627,
+    "activities": [
+      "bridle trail",
+      "hiking",
+      "hunting and fishing"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/frances-slocum-state-forest/"
+  },
+  {
+    "name": "Covered Bridge Retreat",
+    "category": "Forest",
+    "lat": 39.86978411852752,
+    "lng": -87.27408107937593,
+    "activities": [
+      "Covered Bridge is by reservation only",
+      "there currently is no day use of this property. You must rent the cabin or campground to use the facility: bridle trails",
+      "hiking",
+      "biking",
+      "horse stable and small arena. Hunting is an option with complete rental of the facilities."
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/covered-bridge-retreat/"
+  },
+  {
+    "name": "Mountain Tea State Forest",
+    "category": "Forest",
+    "lat": 39.237191969097374,
+    "lng": -86.11863085440974,
+    "activities": [
+      "hunting",
+      "off-trail hiking",
+      "mushrooming",
+      "and wildlife viewing"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/mountain-tea-state-forest/"
+  },
+  {
+    "name": "Ravinia State Forest",
+    "category": "Forest",
+    "lat": 39.4348917282556,
+    "lng": -86.54395062610443,
+    "activities": [
+      "hunting",
+      "wildlife viewing",
+      "hiking",
+      "and gathering of wild berries",
+      "nuts and mushrooms"
+    ],
+    "website": "https://www.in.gov/dnr/forestry/properties/ravinia-state-forest"
+  }
+]
