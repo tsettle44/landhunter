@@ -1,0 +1,21 @@
+{
+  "listings": [
+    {
+      "id": "watch-wabash-001",
+      "title": "Example active listing import: Wabash reservoir tract",
+      "county": "Wabash",
+      "coordinates": {
+        "lat": 40.7285,
+        "lng": -85.9223
+      },
+      "acres": 48,
+      "price": 329000,
+      "url": "https://example.com/replace-with-real-listing",
+      "status": "for-sale",
+      "source": "Manual research export",
+      "speciesFocus": ["deer", "turkey", "fishing"],
+      "habitatTags": ["reservoir", "mixed cover", "crop edge"],
+      "notes": "Replace this with a real listing record from a source you are licensed to use."
+    }
+  ]
+}
