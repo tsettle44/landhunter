@@ -1,11 +1,13 @@
 import type { FeatureCollection, Geometry, Point } from "geojson";
 import type {
   ArcGisLayerConfig,
+  DeerReductionZoneProperties,
   FishAccessProperties,
   HuntingAreaProperties,
   LiveLayerCollections,
   ManagedLandProperties,
-  RecreationPoint
+  RecreationPoint,
+  WaterfowlZoneProperties
 } from "../types";
 import { DATA_SOURCES } from "../data/sources";
 import { getFeatureCenter } from "../lib/geo";
@@ -49,8 +51,8 @@ export async function fetchLiveLayers(signal?: AbortSignal): Promise<LiveLayerCo
       fetchLayer<HuntingAreaProperties, Point>(DATA_SOURCES.huntingPoints, signal),
       fetchLayer<ManagedLandProperties>(DATA_SOURCES.managedHuntLands, signal),
       fetchLayer<FishAccessProperties, Point>(DATA_SOURCES.fishAccess, signal),
-      fetchLayer(DATA_SOURCES.waterfowlZones, signal),
-      fetchLayer(DATA_SOURCES.deerReductionZones, signal)
+      fetchLayer<WaterfowlZoneProperties>(DATA_SOURCES.waterfowlZones, signal),
+      fetchLayer<DeerReductionZoneProperties>(DATA_SOURCES.deerReductionZones, signal)
     ]);
 
   return {
