@@ -41,6 +41,21 @@ export function getFeatureCenter(geometry: GeoJSON.Geometry | null | undefined):
     return { lat, lng };
   }
 
+  if (geometry.type === "GeometryCollection") {
+    const centers = geometry.geometries
+      .map((child) => getFeatureCenter(child))
+      .filter((center): center is Coordinates => Boolean(center));
+
+    if (centers.length === 0) {
+      return undefined;
+    }
+
+    return {
+      lat: centers.reduce((sum, center) => sum + center.lat, 0) / centers.length,
+      lng: centers.reduce((sum, center) => sum + center.lng, 0) / centers.length
+    };
+  }
+
   const coordinates = flattenCoordinates(geometry.coordinates as unknown[]);
   if (coordinates.length === 0) {
     return undefined;

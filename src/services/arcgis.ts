@@ -1,4 +1,4 @@
-import type { FeatureCollection, Geometry } from "geojson";
+import type { FeatureCollection, Geometry, Point } from "geojson";
 import type {
   ArcGisLayerConfig,
   FishAccessProperties,
@@ -10,10 +10,10 @@ import type {
 import { DATA_SOURCES } from "../data/sources";
 import { getFeatureCenter } from "../lib/geo";
 
-export async function fetchLayer<TProperties extends Record<string, unknown>>(
+export async function fetchLayer<TProperties, TGeometry extends Geometry = Geometry>(
   config: ArcGisLayerConfig,
   signal?: AbortSignal
-): Promise<FeatureCollection<Geometry, TProperties>> {
+): Promise<FeatureCollection<TGeometry, TProperties>> {
   const params = new URLSearchParams({
     where: config.where ?? "1=1",
     outFields: config.outFields.join(","),
@@ -29,10 +29,14 @@ export async function fetchLayer<TProperties extends Record<string, unknown>>(
     throw new Error(`${config.label} failed with ${response.status}`);
   }
 
-  const json = (await response.json()) as FeatureCollection<Geometry, TProperties> | { error?: { message?: string } };
+  const json = (await response.json()) as FeatureCollection<TGeometry, TProperties> | { error?: { message?: string } };
 
   if ("error" in json && json.error) {
     throw new Error(`${config.label} failed: ${json.error.message ?? "Unknown ArcGIS error"}`);
+  }
+
+  if (!("type" in json) || json.type !== "FeatureCollection") {
+    throw new Error(`${config.label} returned an unexpected response.`);
   }
 
   return json;
@@ -42,9 +46,9 @@ export async function fetchLiveLayers(signal?: AbortSignal): Promise<LiveLayerCo
   const [huntingAreas, huntingPoints, managedHuntLands, fishAccess, waterfowlZones, deerReductionZones] =
     await Promise.all([
       fetchLayer<HuntingAreaProperties>(DATA_SOURCES.huntingAreas, signal),
-      fetchLayer<HuntingAreaProperties>(DATA_SOURCES.huntingPoints, signal),
+      fetchLayer<HuntingAreaProperties, Point>(DATA_SOURCES.huntingPoints, signal),
       fetchLayer<ManagedLandProperties>(DATA_SOURCES.managedHuntLands, signal),
-      fetchLayer<FishAccessProperties>(DATA_SOURCES.fishAccess, signal),
+      fetchLayer<FishAccessProperties, Point>(DATA_SOURCES.fishAccess, signal),
       fetchLayer(DATA_SOURCES.waterfowlZones, signal),
       fetchLayer(DATA_SOURCES.deerReductionZones, signal)
     ]);
