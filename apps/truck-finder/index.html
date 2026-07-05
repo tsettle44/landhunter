@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Noblesville Full-Size Truck Finder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar" aria-label="App navigation">
+        <a href="#rankings">Rankings</a>
+        <a href="#listings">Listings</a>
+        <a href="#brands">Brand guide</a>
+        <a href="#methodology">Methodology</a>
+      </nav>
+      <section class="hero__content">
+        <p class="eyebrow">Full-size used trucks within 100 miles of Noblesville, Indiana</p>
+        <h1>Find the best value truck under $35k, ideally under 60k miles.</h1>
+        <p class="hero__copy">
+          This app scores current market examples across Ford F-150, Chevrolet Silverado 1500,
+          GMC Sierra 1500, Ram 1500, Toyota Tundra, and Nissan Titan for value, longevity,
+          reliability, and fit to the target budget.
+        </p>
+        <div class="hero__meta" id="snapshotMeta"></div>
+      </section>
+    </header>
+
+    <main>
+      <section class="panel controls" aria-labelledby="filters-title">
+        <div>
+          <p class="eyebrow">Search controls</p>
+          <h2 id="filters-title">Adjust the deal screen</h2>
+          <p>
+            Change the budget or mileage target to see how rankings shift. Listings over the mileage
+            target stay visible as stretch options unless you require exact matches.
+          </p>
+        </div>
+        <form id="filters" class="filters">
+          <label>
+            Max price
+            <input id="budget" name="budget" type="range" min="20000" max="45000" step="500" value="35000" />
+            <span id="budgetValue"></span>
+          </label>
+          <label>
+            Ideal max miles
+            <input id="maxMiles" name="maxMiles" type="range" min="30000" max="120000" step="2500" value="60000" />
+            <span id="maxMilesValue"></span>
+          </label>
+          <label>
+            Minimum year
+            <input id="minYear" name="minYear" type="number" min="2014" max="2026" value="2017" />
+          </label>
+          <label>
+            Sort listings by
+            <select id="sortBy" name="sortBy">
+              <option value="overall">Overall recommendation</option>
+              <option value="value">Best value</option>
+              <option value="longevity">Longest expected life</option>
+              <option value="reliability">Reliability</option>
+              <option value="mileage">Lowest miles</option>
+              <option value="price">Lowest price</option>
+            </select>
+          </label>
+          <label class="checkbox">
+            <input id="exactMatches" name="exactMatches" type="checkbox" />
+            Only show trucks under both targets
+          </label>
+        </form>
+      </section>
+
+      <section id="rankings" class="section" aria-labelledby="rankings-title">
+        <div class="section__heading">
+          <p class="eyebrow">Recommendation</p>
+          <h2 id="rankings-title">Best current choices</h2>
+        </div>
+        <div id="topPicks" class="top-picks"></div>
+      </section>
+
+      <section id="listings" class="section" aria-labelledby="listings-title">
+        <div class="section__heading section__heading--split">
+          <div>
+            <p class="eyebrow">Market snapshot</p>
+            <h2 id="listings-title">Ranked listings and near-matches</h2>
+          </div>
+          <p id="listingCount" class="count"></p>
+        </div>
+        <div id="listingGrid" class="listing-grid"></div>
+      </section>
+
+      <section id="brands" class="section" aria-labelledby="brands-title">
+        <div class="section__heading">
+          <p class="eyebrow">What to shop</p>
+          <h2 id="brands-title">Sweet spot by brand and truck type</h2>
+        </div>
+        <div id="brandGrid" class="brand-grid"></div>
+      </section>
+
+      <section id="watchouts" class="panel section" aria-labelledby="watchouts-title">
+        <div>
+          <p class="eyebrow">Before buying</p>
+          <h2 id="watchouts-title">Inspection checklist</h2>
+        </div>
+        <ul id="buyingRules" class="checklist"></ul>
+      </section>
+
+      <section id="methodology" class="section methodology" aria-labelledby="methodology-title">
+        <div class="section__heading">
+          <p class="eyebrow">How the app decides</p>
+          <h2 id="methodology-title">Scoring methodology and data refresh</h2>
+        </div>
+        <div class="methodology__grid">
+          <article>
+            <h3>Scoring weights</h3>
+            <p>
+              Overall score blends value, mileage fit, brand reliability, expected remaining life,
+              distance, and model year. A truck gets a penalty when it exceeds the budget or target
+              mileage, but near-matches remain visible so you can judge tradeoffs.
+            </p>
+          </article>
+          <article>
+            <h3>Live inventory note</h3>
+            <p>
+              This is a researched snapshot, not a live scraper. The data file is intentionally
+              simple so you can replace listings after opening marketplace searches or dealer pages.
+            </p>
+          </article>
+          <article>
+            <h3>Current conclusion</h3>
+            <p id="currentConclusion"></p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Verify price, fees, taxes, title status, accident history, open recalls, and service records
+        with the seller before making an offer.
+      </p>
+    </footer>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
